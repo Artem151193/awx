@@ -94,6 +94,7 @@ function WorkflowTools({
             variant="tertiary"
             css="margin-right: 30px;"
             onClick={() => onFitGraph()}
+            aria-label={i18n._(t`Fit to screen`)}
           >
             <DesktopIcon />
           </Button>
@@ -104,6 +105,7 @@ function WorkflowTools({
             variant="tertiary"
             css="margin-right: 10px;"
             onClick={() => zoomOut()}
+            aria-label={i18n._(t`Zoom Out`)}
           >
             <MinusIcon />
           </Button>
@@ -118,6 +120,7 @@ function WorkflowTools({
           step="10"
           type="range"
           value={zoomPercentage}
+          aria-label={i18n._(t`Zoom percentage`)}
         />
         <Tooltip content={i18n._(t`Zoom In`)} position="bottom">
           <Button
@@ -125,6 +128,7 @@ function WorkflowTools({
             variant="tertiary"
             css="margin: 0px 25px 0px 10px;"
             onClick={() => zoomIn()}
+            aria-label={i18n._(t`Zoom In`)}
           >
             <PlusIcon />
           </Button>
@@ -136,6 +140,7 @@ function WorkflowTools({
               variant="tertiary"
               css="margin-right: 10px;"
               onClick={() => onPan('left')}
+              aria-label={i18n._(t`Pan Left`)}
             >
               <CaretLeftIcon />
             </Button>
@@ -147,6 +152,7 @@ function WorkflowTools({
                 variant="tertiary"
                 css="margin-bottom: 10px;"
                 onClick={() => onPan('up')}
+                aria-label={i18n._(t`Pan Up`)}
               >
                 <CaretUpIcon />
               </Button>
@@ -159,6 +165,7 @@ function WorkflowTools({
                 ouiaId="visualizer-pan-middle-button"
                 variant="tertiary"
                 onClick={() => onPanToMiddle()}
+                aria-label={i18n._(t`Center graph`)}
               >
                 <HomeIcon />
               </Button>
@@ -169,6 +176,7 @@ function WorkflowTools({
                 variant="tertiary"
                 css="margin-top: 10px;"
                 onClick={() => onPan('down')}
+                aria-label={i18n._(t`Pan Down`)}
               >
                 <CaretDownIcon />
               </Button>
@@ -180,6 +188,7 @@ function WorkflowTools({
               variant="tertiary"
               css="margin-left: 10px;"
               onClick={() => onPan('right')}
+              aria-label={i18n._(t`Pan Right`)}
             >
               <CaretRightIcon />
             </Button>
