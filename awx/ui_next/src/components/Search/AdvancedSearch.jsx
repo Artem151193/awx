@@ -275,6 +275,7 @@ function AdvancedSearch({
           variant="plain"
           target="_blank"
           href={`${getDocsBaseUrl(config)}/html/userguide/search_sort.html`}
+          aria-label={i18n._(t`Advanced search documentation`)}
         >
           <QuestionCircleIcon />
         </Button>
