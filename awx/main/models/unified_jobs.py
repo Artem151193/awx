@@ -1095,7 +1095,7 @@ class UnifiedJob(
                     # If we're dealing with a physical file, use `sed` to clean
                     # up escaped line sequences
                     fd.flush()
-                    subprocess.Popen("sed -i 's/\\\\r\\\\n/\\n/g' {}".format(fd.name), shell=True).wait()
+                    subprocess.Popen(["sed", "-i", r"s/\\r\\n/\n/g", fd.name]).wait()
                     return codecs.open(fd.name, 'r', encoding='utf-8')
                 else:
                     # If we're dealing with an in-memory string buffer, use
