@@ -91,6 +91,7 @@ function WorkflowTools({
         >
           <Button
             ouiaId="visualizer-zoom-to-fit-button"
+            aria-label={i18n._(t`Fit graph to screen`)}
             variant="tertiary"
             css="margin-right: 30px;"
             onClick={() => onFitGraph()}
@@ -101,6 +102,7 @@ function WorkflowTools({
         <Tooltip content={i18n._(t`Zoom Out`)} position="bottom">
           <Button
             ouiaId="visualizer-zoom-out-button"
+            aria-label={i18n._(t`Zoom Out`)}
             variant="tertiary"
             css="margin-right: 10px;"
             onClick={() => zoomOut()}
@@ -122,6 +124,7 @@ function WorkflowTools({
         <Tooltip content={i18n._(t`Zoom In`)} position="bottom">
           <Button
             ouiaId="visualizer-zoom-in-button"
+            aria-label={i18n._(t`Zoom In`)}
             variant="tertiary"
             css="margin: 0px 25px 0px 10px;"
             onClick={() => zoomIn()}
@@ -133,6 +136,7 @@ function WorkflowTools({
           <Tooltip content={i18n._(t`Pan Left`)} position="left">
             <Button
               ouiaId="visualizer-pan-left-button"
+              aria-label={i18n._(t`Pan Left`)}
               variant="tertiary"
               css="margin-right: 10px;"
               onClick={() => onPan('left')}
@@ -144,6 +148,7 @@ function WorkflowTools({
             <Tooltip content={i18n._(t`Pan Up`)} position="top">
               <Button
                 ouiaId="visualizer-pan-up-button"
+                aria-label={i18n._(t`Pan Up`)}
                 variant="tertiary"
                 css="margin-bottom: 10px;"
                 onClick={() => onPan('up')}
@@ -157,6 +162,7 @@ function WorkflowTools({
             >
               <Button
                 ouiaId="visualizer-pan-middle-button"
+                aria-label={i18n._(t`Center graph`)}
                 variant="tertiary"
                 onClick={() => onPanToMiddle()}
               >
@@ -166,6 +172,7 @@ function WorkflowTools({
             <Tooltip content={i18n._(t`Pan Down`)} position="bottom">
               <Button
                 ouiaId="visualizer-pan-down-button"
+                aria-label={i18n._(t`Pan Down`)}
                 variant="tertiary"
                 css="margin-top: 10px;"
                 onClick={() => onPan('down')}
@@ -177,6 +184,7 @@ function WorkflowTools({
           <Tooltip content={i18n._(t`Pan Right`)} position="right">
             <Button
               ouiaId="visualizer-pan-right-button"
+              aria-label={i18n._(t`Pan Right`)}
               variant="tertiary"
               css="margin-left: 10px;"
               onClick={() => onPan('right')}
